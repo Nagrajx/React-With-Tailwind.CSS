@@ -1,0 +1,48 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.navbar{
+  padding: 20px;
+  background-color: #333;
+  color: #fff;
+}
+.navbar-container{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.nav-links{
+  display: flex;
+  gap: 20px;
+  cursor: pointer;
+} 
+
+.links{
+   text-decoration: none;
+  color: #fff;
+  display: flex; 
+  gap: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 18px;
+}
+.button{
+   display: flex;
+    gap: 20px;
+}
+
+.button .btn{
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #333;
+  border: none;
+  cursor: pointer;
+  background-color: aqua;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
