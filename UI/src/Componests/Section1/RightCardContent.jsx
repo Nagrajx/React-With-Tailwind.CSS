@@ -11,6 +11,7 @@ export const RightCardContent = (props) => {
                 <div>
                     < p className='text-lg leading-relaxed text-white  mb-6'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio molestiae quidem iure impedit cum laboriosam, </p>
                     <div>
+                        {/* if you want to pass specific color is first pass through props and write here style={{backgroundColor:props.color}} */}
                         <button className='bg-blue-600  text-white font-medium px-7 py-3 rounded-full text-lg'>{props.tag}</button>
                         <button className='bg-blue-600 text-white font-medium px-4 py-3 rounded-full'><i className="ri-arrow-right-line"></i></button>
                     </div>
